@@ -1,0 +1,139 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.hero{
+    width:100%;
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.45),
+    rgba(0,0,0,0.45)),
+    url("images/mountain.jpg");
+
+    background-size:cover;
+    background-position:center 15%;
+
+    position:relative;
+}
+
+/* Navbar */
+
+.navbar{
+    width:100%;
+    padding:25px 80px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    border-bottom:1px solid rgba(255,255,255,0.3);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:white;
+}
+
+.logo span{
+    width:5px;
+    height:22px;
+    display:inline-block;
+    border-radius:3px;
+}
+
+.color1{
+    background:#ff4d6d;
+}
+
+.color2{
+    background:#ffd43b;
+}
+
+.color3{
+    background:#4dabf7;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#ff5c8a;
+}
+
+/* Hero Content */
+
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    color:white;
+    width:80%;
+}
+
+.hero-content h1{
+    font-size:60px;
+    font-weight:300;
+    margin-bottom:25px;
+    line-height:1.3;
+}
+
+.hero-content p{
+    max-width:700px;
+    margin:0 auto 40px;
+    font-size:18px;
+    line-height:1.6;
+}
+
+/* Buttons */
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+}
+
+.btn{
+    text-decoration:none;
+    background:white;
+    color:black;
+    padding:15px 35px;
+    border-radius:50px;
+    font-weight:600;
+}
+
+.video-btn{
+    text-decoration:none;
+    color:white;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.video-btn i{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#ff4d6d;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
